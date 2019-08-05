@@ -8,12 +8,13 @@
 
 Here you can find the complete instructions for the Proteas Robot.
 
-The instructions separated into seven sections.
+The instructions separated into seven chapters.
 
 1. Parts preassembly
-2. Robot assembly
-3. Software installation.
-4. Software usage
-5. Library usage
-6. Exercises for the class
-7. Parts list
+2. Parts description
+3. Parts list
+4. Robot assembly
+5. Classes description
+6. Robot usage
+7. Expert users
+

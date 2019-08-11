@@ -1,20 +1,36 @@
 
+# :rocket: GSOC 2019 - A DIY robot kit for educators Wiki 
 
-# Welcome to the gsoc2019-diyrobot wiki!
 
-<font color='red'>Under Construction</font>
 
 ![simple robot](./images/simple.png)
 
-Here you can find the complete instructions for the Proteas Robot.
+With that project designed an easy to assembly and program robot. The designs is 3D printable and all the electronics parts are easy to find in any electronic equipment store. The robot have the  Raspberry Pi 3+  as the main computer with Raspbian operating system combined with Jupyter Notebook as programing interface and a Node.js application as front end main control page. You can program and control the robot through your browser using the Proteas wireless access Point. 
+
+**The 3D printed parts and the source code can be found [here](https://github.com/eellak/gsoc2019-diyrobot).**
+
+## Complete instructions for the Proteas Robot.
 
 The instructions separated into seven chapters.
 
-1. Parts preassembly
-2. Parts description
-3. Parts list
-4. Robot assembly
-5. Classes description
-6. Robot usage
-7. Expert users
+1. [Parts preassembly](./1.-Parts-Preassembly.md)
+2. [Parts description](./2.-Parts-description.md)
+3. [Parts list](./3.-Parts-list.md)
+4. [Robot assembly](./4.-Robot-assembly.md)
+5. [Classes description](./5.-Classes-description.md)
+6. [Robot usage](./6.-Robot-usage.md)
+7. [Expert users](./7.-Expert-users.md)
 
+### Student
+
+* Christos Chronis
+
+### GSoC Mentors
+
+* Iraklis Varlamis
+* Theodoros Karounos
+* Konstantinos Kalovrektis
+
+### Organization :  Open Technologies Alliance - GFOSS 
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /><br></a>The 3D designs, educational material and text is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.

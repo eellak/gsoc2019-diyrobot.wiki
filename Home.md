@@ -13,13 +13,13 @@ With that project designed an easy to assembly and program robot. The designs is
 
 The instructions separated into seven chapters.
 
-1. [Parts preassembly](./1.-Parts-Preassembly.md)
-2. [Parts description](./2.-Parts-description.md)
-3. [Parts list](./3.-Parts-list.md)
-4. [Robot assembly](./4.-Robot-assembly.md)
-5. [Classes description](./5.-Classes-description.md)
-6. [Robot usage](./6.-Robot-usage.md)
-7. [Expert users](./7.-Expert-users.md)
+1. [Parts preassembly](/1.-Parts-Preassembly)
+2. [Parts description](/2.-Parts-description)
+3. [Parts list](/3.-Parts-list)
+4. [Robot assembly](/4.-Robot-assembly)
+5. [Classes description](/5.-Classes-description)
+6. [Robot usage](/6.-Robot-usage)
+7. [Expert users](/7.-Expert-users)
 
 ### Student
 

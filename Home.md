@@ -13,13 +13,13 @@ With that project designed an easy to assembly and program robot. The designs is
 
 The instructions separated into seven chapters.
 
-1. [Parts preassembly](/1.-Parts-Preassembly)
-2. [Parts description](/2.-Parts-description)
-3. [Parts list](/3.-Parts-list)
-4. [Robot assembly](/4.-Robot-assembly)
-5. [Classes description](/5.-Classes-description)
-6. [Robot usage](/6.-Robot-usage)
-7. [Expert users](/7.-Expert-users)
+1. [Parts preassembly](https://github.com/eellak/gsoc2019-diyrobot/wiki/1.-Parts-preassembly)
+2. [Parts description](https://github.com/eellak/gsoc2019-diyrobot/wiki/2.-Parts-description)
+3. [Parts list](https://github.com/eellak/gsoc2019-diyrobot/wiki/3.-Parts-list)
+4. [Robot assembly](https://github.com/eellak/gsoc2019-diyrobot/wiki/4.-Robot-assembly)
+5. [Classes description](https://github.com/eellak/gsoc2019-diyrobot/wiki/5.-Classes-description)
+6. [Robot usage](https://github.com/eellak/gsoc2019-diyrobot/wiki/6.-Robot-usage)
+7. [Expert users](https://github.com/eellak/gsoc2019-diyrobot/wiki/7.-Expert-users)
 
 ### Student
 
